@@ -18,7 +18,7 @@ spec:
     spec:
       project: default
       source:
-        repoURL: __GITOPS_REPO_URL__
+        repoURL: https://github.com/triputmetee-glitch/shoplab-gitops-user27.git
         targetRevision: main
         path: "overlays/{{.env}}"
       destination:
